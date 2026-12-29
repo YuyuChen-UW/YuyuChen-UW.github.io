@@ -54,7 +54,7 @@
         flex-wrap: wrap;
         gap: 18px;
         margin: 0 0 28px;
-        padding-bottom: 12px;
+        padding: 16px 0 12px;
         border-bottom: 1px solid #e5e5e5;
       }
 
@@ -63,6 +63,7 @@
         align-items: center;
         gap: 7px;
         color: #043361;
+        font-size: 20px;
         font-weight: 600;
         border-bottom: 2px solid transparent;
         padding-bottom: 3px;
@@ -76,6 +77,11 @@
 
       .top-nav i {
         display: none;
+      }
+
+      .wrapper > header,
+      .wrapper > section {
+        padding-top: 0;
       }
 
       @media (prefers-color-scheme: dark) {
@@ -134,6 +140,13 @@
   </head>
   <body>
     <div class="wrapper">
+      <nav class="top-nav" aria-label="Section navigation">
+        <a class="{% if page.nav == 'about' %}active{% endif %}" href="{{ "/" | relative_url }}"><span>About</span></a>
+        <a class="{% if page.nav == 'research' %}active{% endif %}" href="{{ "/research/" | relative_url }}"><span>Research</span></a>
+        <a class="{% if page.nav == 'teaching' %}active{% endif %}" href="{{ "/teaching/" | relative_url }}"><span>Teaching</span></a>
+        <a class="{% if page.nav == 'service' %}active{% endif %}" href="{{ "/service/" | relative_url }}"><span>Service</span></a>
+      </nav>
+
       <header>
         
         {% if site.avatar %}
@@ -195,13 +208,6 @@
 
       </header>
       <section>
-
-      <nav class="top-nav" aria-label="Section navigation">
-        <a class="{% if page.nav == 'about' %}active{% endif %}" href="{{ "/" | relative_url }}"><span>About</span></a>
-        <a class="{% if page.nav == 'research' %}active{% endif %}" href="{{ "/research/" | relative_url }}"><span>Research</span></a>
-        <a class="{% if page.nav == 'teaching' %}active{% endif %}" href="{{ "/teaching/" | relative_url }}"><span>Teaching</span></a>
-        <a class="{% if page.nav == 'service' %}active{% endif %}" href="{{ "/service/" | relative_url }}"><span>Service</span></a>
-      </nav>
 
       {{ content }}
 

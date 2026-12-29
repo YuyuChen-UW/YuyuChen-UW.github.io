@@ -26,33 +26,6 @@ nav: about
 - Maplesoft Best Student Paper Award, the 24th Congress on Insurance: Mathematics and Economics 
 <!--- Honorable mention of the Best Student Presentation Award, the 56th Actuarial Research Conference-->
 
-## Conferences
-### Invited Conference Presentations
-<ul class="paper-list" style="list-style-type: none; padding-left: 0;">
-  <li><span class="date-col">2025.12</span>Annual Meeting of the Australian Mathematical Society, Melbourne, Australia</li>
-  <li><span class="date-col">2023.12</span>Annual Meeting of the Australian Mathematical Society, Brisbane, Australia</li>
-  <li><span class="date-col">2022.08</span>Extreme Value Theory and Quantitative Risk Management Workshop, Shanghai, China, Online</li>
-</ul>
-
-### Contributed Conference Presentations
-<ul class="paper-list" style="list-style-type: none; padding-left: 0;">
-  <li><span class="date-col">2026.07</span>International Congress on Insurance: Mathematics and Economics, Seoul, South Korea</li>
-  <li><span class="date-col">2026.01</span>ASTIN Bulletin Conference, Zurich, Switzerland</li>
-  <li><span class="date-col">2025.12</span>Australasian Actuarial Education and Research Symposium, Sydney, Australia</li>
-  <li><span class="date-col">2025.09</span>Risk Sciences Annual Conference, Singapore</li>
-  <li><span class="date-col">2024.12</span>Quantitative Methods in Finance Conference, Sydney, Australia</li>
-  <li><span class="date-col">2024.11</span>Australasian Actuarial Education and Research Symposium, Melbourne, Australia</li>
-  <li><span class="date-col">2023.11</span>Australasian Actuarial Education and Research Symposium, Wellington, New Zealand</li>
-  <li><span class="date-col">2023.07</span>National Conference on Probability Limit Theory and Large Sample Theory, Xining, China</li>
-  <li><span class="date-col">2023.07</span>China International Conference on Insurance and Risk Management, Guangzhou, China</li>
-  <li><span class="date-col">2021.10</span>International Actuarial Association Joint Section Colloquium, Online</li>
-  <li><span class="date-col">2021.08</span>Actuarial Research Conference, Online</li>
-  <li><span class="date-col">2021.07</span>International Congress on Insurance: Mathematics and Economics, Online</li>
-  <li><span class="date-col">2021.05</span>PKU-NUS Annual International Conference on Quantitative Finance and Economics, Online</li>
-  <li><span class="date-col">2020.02</span>SAS Research Presentation Day, Waterloo, Canada</li>
-  <li><span class="date-col">2018.05</span>Alberta Mathematics Dialogue, Calgary, Canada</li>
-</ul>
-
 ## Seminars
 <ul class="paper-list" style="list-style-type: none; padding-left: 0;">
   <li><span class="date-col">2026.07</span>School of Mathematics Seminar, Southwestern University of Finance and Economics, China</li>

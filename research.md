@@ -47,3 +47,30 @@ Actuarial Science and Quantitative Risk Management.
   <li>[2] Chen, Y., Lin, L., and Wang, R. (2022). Risk aggregation under dependence uncertainty and an order constraint. <em>Insurance: Mathematics and Economics</em>. <a href="https://doi.org/10.1016/j.insmatheco.2021.10.006">[doi]</a> <a href="https://arxiv.org/abs/2104.07718">[arXiv]</a></li>
   <li>[1] Badescu, A., Chen, Y., Couch, M., and Cui, Z. (2019). Variance swaps valuation under non-affine GARCH models and their diffusion limits. <em>Quantitative Finance</em>. <a href="https://doi.org/10.1080/14697688.2018.1478120">[doi]</a> <a href="https://www.researchgate.net/publication/326759271_Variance_swaps_valuation_under_non-affine_GARCH_models_and_their_diffusion_limits/link/5b7c82a8a6fdcc5f8b5afd79/download">[PDF]</a></li>
 </ul>
+
+## Conferences
+### Invited Conference Presentations
+<ul class="paper-list" style="list-style-type: none; padding-left: 0;">
+  <li><span class="date-col">2025.12</span>Annual Meeting of the Australian Mathematical Society, Melbourne, Australia</li>
+  <li><span class="date-col">2023.12</span>Annual Meeting of the Australian Mathematical Society, Brisbane, Australia</li>
+  <li><span class="date-col">2022.08</span>Extreme Value Theory and Quantitative Risk Management Workshop, Shanghai, China, Online</li>
+</ul>
+
+### Contributed Conference Presentations
+<ul class="paper-list" style="list-style-type: none; padding-left: 0;">
+  <li><span class="date-col">2026.07</span>International Congress on Insurance: Mathematics and Economics, Seoul, South Korea</li>
+  <li><span class="date-col">2026.01</span>ASTIN Bulletin Conference, Zurich, Switzerland</li>
+  <li><span class="date-col">2025.12</span>Australasian Actuarial Education and Research Symposium, Sydney, Australia</li>
+  <li><span class="date-col">2025.09</span>Risk Sciences Annual Conference, Singapore</li>
+  <li><span class="date-col">2024.12</span>Quantitative Methods in Finance Conference, Sydney, Australia</li>
+  <li><span class="date-col">2024.11</span>Australasian Actuarial Education and Research Symposium, Melbourne, Australia</li>
+  <li><span class="date-col">2023.11</span>Australasian Actuarial Education and Research Symposium, Wellington, New Zealand</li>
+  <li><span class="date-col">2023.07</span>National Conference on Probability Limit Theory and Large Sample Theory, Xining, China</li>
+  <li><span class="date-col">2023.07</span>China International Conference on Insurance and Risk Management, Guangzhou, China</li>
+  <li><span class="date-col">2021.10</span>International Actuarial Association Joint Section Colloquium, Online</li>
+  <li><span class="date-col">2021.08</span>Actuarial Research Conference, Online</li>
+  <li><span class="date-col">2021.07</span>International Congress on Insurance: Mathematics and Economics, Online</li>
+  <li><span class="date-col">2021.05</span>PKU-NUS Annual International Conference on Quantitative Finance and Economics, Online</li>
+  <li><span class="date-col">2020.02</span>SAS Research Presentation Day, Waterloo, Canada</li>
+  <li><span class="date-col">2018.05</span>Alberta Mathematics Dialogue, Calgary, Canada</li>
+</ul>

@@ -34,17 +34,28 @@
     <link rel="stylesheet" href="{{ "/assets/css/publications-no-dark-mode.css" | relative_url }}">
     {% endif %}
     <style>
+      @font-face {
+        font-family: "CV Numerals";
+        src: local("Cambria"), local("Times New Roman"), local("TimesNewRomanPSMT"), local("Times");
+        font-style: normal;
+        font-weight: 400;
+        unicode-range: U+0030-0039;
+      }
+
       body {
-        font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+        font-family: "CV Numerals", Georgia, Cambria, "Times New Roman", Times, serif;
         font-size: 16px;
+        font-weight: 400;
+        font-variant-numeric: lining-nums tabular-nums;
       }
 
       email {
         font-family: inherit;
       }
 
-      strong {
-        font-weight: 700;
+      h1, h2, h3, h4, h5, h6,
+      strong, b, th, dt, education, papertitle {
+        font-weight: 400;
       }
 
       ul.paper-list {
@@ -73,7 +84,7 @@
         gap: 7px;
         color: #043361;
         font-size: 20px;
-        font-weight: 600;
+        font-weight: 400;
         border-bottom: 2px solid transparent;
         padding-bottom: 3px;
       }

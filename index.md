@@ -25,15 +25,3 @@ nav: about
 - Sprott Scholarship, University of Waterloo
 - Maplesoft Best Student Paper Award, the 24th Congress on Insurance: Mathematics and Economics 
 <!--- Honorable mention of the Best Student Presentation Award, the 56th Actuarial Research Conference-->
-
-## Seminars
-<ul class="paper-list" style="list-style-type: none; padding-left: 0;">
-  <li><span class="date-col">2026.07</span>School of Mathematics Seminar, Southwestern University of Finance and Economics, China</li>
-  <li><span class="date-col">2026.01</span>Actuarial Science & Mathematical Finance Seminar, University of Amsterdam, Netherlands</li>
-  <li><span class="date-col">2025.10</span>School of Risk and Actuarial Studies Seminar, UNSW Sydney, Australia</li>
-  <li><span class="date-col">2024.03</span>Department of Econometrics and Business Statistics Seminar, Monash University, Australia</li>
-  <li><span class="date-col">2023.11</span>School of Mathematics, Statistics and Actuarial Science, University of Essex, Online</li>
-  <li><span class="date-col">2023.09</span>School of Mathematical Science Seminar, Nankai University, Online</li>
-  <li><span class="date-col">2023.08</span>School of Risk and Actuarial Studies Seminar, UNSW Sydney, Australia</li>
-  <li><span class="date-col">2022.09</span>Mathematical and Computational Finance Lab Seminar, University of Calgary, Canada</li>
-</ul>

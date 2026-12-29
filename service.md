@@ -37,7 +37,7 @@ permalink: /service/
 </style>
 
 <div class="service-category">
-  <strong>Actuarial Science</strong>
+  <strong>Actuarial Science:</strong>
   <ul class="journal-columns">
     <li>Insurance: Mathematics and Economics</li>
     <li>ASTIN Bulletin</li>
@@ -48,7 +48,7 @@ permalink: /service/
 </div>
 
 <div class="service-category">
-  <strong>Operations Research</strong>
+  <strong>Operations Research:</strong>
   <ul class="journal-columns">
     <li>Operations Research</li>
     <li>European Journal of Operational Research</li>
@@ -57,7 +57,7 @@ permalink: /service/
 </div>
 
 <div class="service-category">
-  <strong>Statistics</strong>
+  <strong>Statistics:</strong>
   <ul class="journal-columns">
     <li>Electronic Journal of Statistics</li>
     <li>Scandinavian Journal of Statistics</li>
@@ -66,7 +66,7 @@ permalink: /service/
 </div>
 
 <div class="service-category">
-  <strong>Other fields</strong>
+  <strong>Other fields:</strong>
   <ul class="journal-columns">
     <li>Journal of Mathematical Economics</li>
     <li>International Journal of Theoretical and Applied Finance</li>

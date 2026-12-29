@@ -15,13 +15,13 @@ permalink: /research/
 
 Actuarial Science and Quantitative Risk Management.
 
-- **Risk aggregation**
-- **Risk sharing**
-- **Stochastic dominance**
-- **Dependence modelling**
-- **Model uncertainty**
-- **Capital allocation**
-- **Optimal insurance**
+- Risk aggregation
+- Risk sharing
+- Stochastic dominance
+- Dependence modelling
+- Model uncertainty
+- Capital allocation
+- Optimal insurance
 
 ## Manuscripts
 <ul class="paper-list" style="list-style-type: none; padding-left: 0;">
@@ -73,4 +73,16 @@ Actuarial Science and Quantitative Risk Management.
   <li><span class="date-col">2021.05</span>PKU-NUS Annual International Conference on Quantitative Finance and Economics, Online</li>
   <li><span class="date-col">2020.02</span>SAS Research Presentation Day, Waterloo, Canada</li>
   <li><span class="date-col">2018.05</span>Alberta Mathematics Dialogue, Calgary, Canada</li>
+</ul>
+
+## Seminars
+<ul class="paper-list" style="list-style-type: none; padding-left: 0;">
+  <li><span class="date-col">2026.07</span>School of Mathematics Seminar, Southwestern University of Finance and Economics, China</li>
+  <li><span class="date-col">2026.01</span>Actuarial Science & Mathematical Finance Seminar, University of Amsterdam, Netherlands</li>
+  <li><span class="date-col">2025.10</span>School of Risk and Actuarial Studies Seminar, UNSW Sydney, Australia</li>
+  <li><span class="date-col">2024.03</span>Department of Econometrics and Business Statistics Seminar, Monash University, Australia</li>
+  <li><span class="date-col">2023.11</span>School of Mathematics, Statistics and Actuarial Science, University of Essex, Online</li>
+  <li><span class="date-col">2023.09</span>School of Mathematical Science Seminar, Nankai University, Online</li>
+  <li><span class="date-col">2023.08</span>School of Risk and Actuarial Studies Seminar, UNSW Sydney, Australia</li>
+  <li><span class="date-col">2022.09</span>Mathematical and Computational Finance Lab Seminar, University of Calgary, Canada</li>
 </ul>

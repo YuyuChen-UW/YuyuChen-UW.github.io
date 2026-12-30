@@ -43,6 +43,7 @@
       }
 
       body {
+        color: #000;
         font-family: "CV Numerals", Georgia, Cambria, "Times New Roman", Times, serif;
         font-size: 16px;
         font-weight: 400;
@@ -51,6 +52,27 @@
 
       email {
         font-family: inherit;
+      }
+
+      header h1 {
+        font-size: 26px;
+      }
+
+      header position {
+        font-size: 1rem;
+      }
+
+      header department,
+      header autocolor {
+        font-size: 1rem;
+      }
+
+      autocolor, strong {
+        color: #000;
+      }
+
+      h1, h2, h3, h4, h5, h6 {
+        color: #1c527b;
       }
 
       h1, h2, h3, h4, h5, h6,
@@ -79,29 +101,38 @@
 
       .top-nav {
         display: flex;
-        align-items: center;
+        align-items: stretch;
         flex-wrap: wrap;
-        gap: 18px;
         margin: 0 0 28px;
-        padding: 16px 0 12px;
-        border-bottom: 1px solid #e5e5e5;
+        padding: 0;
+        background-color: #1c527b;
       }
 
       .top-nav a {
         display: inline-flex;
         align-items: center;
-        gap: 7px;
-        color: #043361;
+        box-sizing: border-box;
+        min-height: 52px;
+        padding: 0 20px;
+        color: #fff;
         font-size: 18px;
         font-weight: 400;
-        border-bottom: 2px solid transparent;
-        padding-bottom: 3px;
+        text-decoration: none;
       }
 
-      .top-nav a.active,
       .top-nav a:hover {
-        border-bottom-color: #043361;
-        color: #043361;
+        background-color: #2b648e;
+        color: #fff;
+      }
+
+      .top-nav a.active {
+        box-shadow: inset 0 -3px 0 #fff;
+        color: #fff;
+      }
+
+      .top-nav a:focus-visible {
+        outline: 2px solid #fff;
+        outline-offset: -5px;
       }
 
       .top-nav i {
@@ -113,26 +144,20 @@
         padding-top: 0;
       }
 
-      @media (prefers-color-scheme: dark) {
-        .top-nav {
-          border-bottom-color: #3a3b44;
-        }
-
-        .top-nav a,
-        .top-nav a.active,
-        .top-nav a:hover {
-          color: rgb(62, 183, 240);
-          border-bottom-color: rgb(62, 183, 240);
-        }
-
+      @media screen and (max-width: 480px) {
         .top-nav a {
-          border-bottom-color: transparent;
+          flex: 1 1 50%;
+          justify-content: center;
         }
       }
 
       @media print, screen and (min-width: 961px) {
         .wrapper {
           width: 1040px;
+        }
+
+        .top-nav {
+          margin-inline: -40px;
         }
 
         header,
@@ -147,11 +172,11 @@
         }
 
         header h1 {
-          font-size: 34px;
+          font-size: 30px;
         }
 
         header position {
-          font-size: 1.25rem !important;
+          font-size: 1.125rem;
         }
 
         header a,
@@ -171,10 +196,10 @@
   <body>
     <div class="wrapper">
       <nav class="top-nav" aria-label="Section navigation">
-        <a class="{% if page.nav == 'about' %}active{% endif %}" href="{{ "/" | relative_url }}"><span>About</span></a>
-        <a class="{% if page.nav == 'research' %}active{% endif %}" href="{{ "/research/" | relative_url }}"><span>Research</span></a>
-        <a class="{% if page.nav == 'teaching' %}active{% endif %}" href="{{ "/teaching/" | relative_url }}"><span>Teaching</span></a>
-        <a class="{% if page.nav == 'service' %}active{% endif %}" href="{{ "/service/" | relative_url }}"><span>Service</span></a>
+        <a class="{% if page.nav == 'about' %}active{% endif %}" {% if page.nav == 'about' %}aria-current="page"{% endif %} href="{{ "/" | relative_url }}"><span>About</span></a>
+        <a class="{% if page.nav == 'research' %}active{% endif %}" {% if page.nav == 'research' %}aria-current="page"{% endif %} href="{{ "/research/" | relative_url }}"><span>Research</span></a>
+        <a class="{% if page.nav == 'teaching' %}active{% endif %}" {% if page.nav == 'teaching' %}aria-current="page"{% endif %} href="{{ "/teaching/" | relative_url }}"><span>Teaching</span></a>
+        <a class="{% if page.nav == 'service' %}active{% endif %}" {% if page.nav == 'service' %}aria-current="page"{% endif %} href="{{ "/service/" | relative_url }}"><span>Service</span></a>
       </nav>
 
       <header>
@@ -186,7 +211,7 @@
         <h1>{{ site.title }}</h1>
 
         {% if site.position %}
-        <position style="font-size:1.10rem;">{{ site.position }}</position>
+        <position>{{ site.position }}</position>
         <br>
         {% endif %}
         {% if site.department %}

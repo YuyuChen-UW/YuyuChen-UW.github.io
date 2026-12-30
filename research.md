@@ -9,19 +9,33 @@ permalink: /research/
     color: #800080;
     font-style: italic;
   }
+
+  .research-interests {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.25rem 2rem;
+  }
+
+  @media screen and (max-width: 600px) {
+    .research-interests {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
 </style>
 
 ## Research Interests
 
-Actuarial Science and Quantitative Risk Management.
+Actuarial Science and Quantitative Risk Management
 
-- Risk aggregation
-- Risk sharing
-- Stochastic dominance
-- Dependence modelling
-- Model uncertainty
-- Capital allocation
-- Optimal insurance
+<ul class="research-interests">
+  <li>Risk aggregation</li>
+  <li>Risk sharing</li>
+  <li>Stochastic dominance</li>
+  <li>Dependence modelling</li>
+  <li>Model uncertainty</li>
+  <li>Capital allocation</li>
+  <li>Optimal insurance</li>
+</ul>
 
 ## Manuscripts
 <ul class="paper-list" style="list-style-type: none; padding-left: 0;">
@@ -38,7 +52,7 @@ Actuarial Science and Quantitative Risk Management.
   <li>[11] Chen, Y., Wang, R., Wang, Y., and Zhu, W. (2026). Sub-uniformity of harmonic mean p-values. <em>Canadian Journal of Statistics</em>. <a href="https://doi.org/10.1002/cjs.70017">[doi]</a> <a href="https://arxiv.org/abs/2405.01368">[arXiv]</a></li>
   <li>[10] Chen, Y. and Shneer, S. (2026). Risk aggregation and stochastic dominance for a class of heavy-tailed distributions. <em>ASTIN Bulletin</em>. <a href="https://doi.org/10.1017/asb.2025.10053">[doi]</a> <a href="https://arxiv.org/abs/2408.15033">[arXiv]</a></li>
   <li>[9] Chen, Y., Embrechts, P., and Wang, R. (2025). Risk exchange under infinite-mean Pareto models. <em>Insurance: Mathematics and Economics</em>. <a href="https://doi.org/10.1016/j.insmatheco.2025.103131">[doi]</a> <a href="https://arxiv.org/abs/2403.20171">[arXiv]</a></li>
-  <li>[8] Boonen, T.J., Chen, Y., Han, X., and Wang, Q. (2025). Optimal insurance design with Lambda-Value-at-Risk. <em>European Journal of Operational Research</em>. <a href="https://doi.org/10.1016/j.ejor.2025.04.038">[doi]</a> <a href="https://arxiv.org/abs/2408.09799">[arXiv]</a></li>
+  <li>[8] Boonen, T. J., Chen, Y., Han, X., and Wang, Q. (2025). Optimal insurance design with Lambda-Value-at-Risk. <em>European Journal of Operational Research</em>. <a href="https://doi.org/10.1016/j.ejor.2025.04.038">[doi]</a> <a href="https://arxiv.org/abs/2408.09799">[arXiv]</a></li>
   <li>[7] Chen, Y., Embrechts, P., and Wang, R. (2025). An unexpected stochastic dominance: Pareto distributions, dependence, and diversification. <em>Operations Research</em>. <a href="https://doi.org/10.1287/opre.2022.0505">[doi]</a> <a href="https://arxiv.org/abs/2208.08471">[arXiv]</a></li>
   <li>[6] Chen, Y., Hu, T., Wang, R., and Zou, Z. (2025). Diversification for infinite-mean Pareto models without risk aversion. <em>European Journal of Operational Research</em>. <a href="https://doi.org/10.1016/j.ejor.2025.01.039">[doi]</a> <a href="https://arxiv.org/abs/2404.18467">[arXiv]</a></li>
   <li>[5] Chen, Y. and Wang, R. (2025). Infinite-mean models in risk management: Discussions and recent advances. <em>Risk Sciences</em>. <a href="https://doi.org/10.1016/j.risk.2024.100003">[doi]</a> <a href="https://arxiv.org/abs/2408.08678">[arXiv]</a></li>
@@ -49,14 +63,14 @@ Actuarial Science and Quantitative Risk Management.
 </ul>
 
 ## Conferences
-### Invited Conference Presentations
+### Invited Presentations
 <ul class="paper-list" style="list-style-type: none; padding-left: 0;">
   <li><span class="date-col">2025.12</span>Annual Meeting of the Australian Mathematical Society, Melbourne, Australia</li>
   <li><span class="date-col">2023.12</span>Annual Meeting of the Australian Mathematical Society, Brisbane, Australia</li>
   <li><span class="date-col">2022.08</span>Extreme Value Theory and Quantitative Risk Management Workshop, Shanghai, China, Online</li>
 </ul>
 
-### Contributed Conference Presentations
+### Contributed Presentations
 <ul class="paper-list" style="list-style-type: none; padding-left: 0;">
   <li><span class="date-col">2026.07</span>International Congress on Insurance: Mathematics and Economics, Seoul, South Korea</li>
   <li><span class="date-col">2026.01</span>ASTIN Bulletin Conference, Zurich, Switzerland</li>

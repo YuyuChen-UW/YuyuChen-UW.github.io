@@ -18,9 +18,9 @@ permalink: /service/
   .journal-columns {
     columns: 2;
     column-gap: 2.5rem;
-    list-style-type: none;
+    list-style-type: disc;
     margin: 0;
-    padding-left: 0;
+    padding-left: 1.25rem;
   }
 
   .journal-columns li {

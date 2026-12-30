@@ -104,7 +104,7 @@
         align-items: stretch;
         flex-wrap: wrap;
         margin: 0 0 28px;
-        padding: 0;
+        padding: 0 max(16px, calc((100% - 1280px) / 2));
         background-color: #1c527b;
       }
 
@@ -144,6 +144,13 @@
         padding-top: 0;
       }
 
+      @media screen and (max-width: 960px) {
+        .top-nav {
+          margin: -15px -15px 28px;
+          padding-inline: 15px;
+        }
+      }
+
       @media screen and (max-width: 480px) {
         .top-nav a {
           flex: 1 1 50%;
@@ -153,11 +160,7 @@
 
       @media print, screen and (min-width: 961px) {
         .wrapper {
-          width: 1040px;
-        }
-
-        .top-nav {
-          margin-inline: -40px;
+          width: min(1200px, calc(100% - 112px));
         }
 
         header,
@@ -185,7 +188,7 @@
         }
 
         section {
-          width: 780px;
+          width: calc(100% - 260px);
           transform: translateX(40px);
         }
       }
@@ -194,14 +197,14 @@
 
   </head>
   <body>
-    <div class="wrapper">
-      <nav class="top-nav" aria-label="Section navigation">
-        <a class="{% if page.nav == 'about' %}active{% endif %}" {% if page.nav == 'about' %}aria-current="page"{% endif %} href="{{ "/" | relative_url }}"><span>About</span></a>
-        <a class="{% if page.nav == 'research' %}active{% endif %}" {% if page.nav == 'research' %}aria-current="page"{% endif %} href="{{ "/research/" | relative_url }}"><span>Research</span></a>
-        <a class="{% if page.nav == 'teaching' %}active{% endif %}" {% if page.nav == 'teaching' %}aria-current="page"{% endif %} href="{{ "/teaching/" | relative_url }}"><span>Teaching</span></a>
-        <a class="{% if page.nav == 'service' %}active{% endif %}" {% if page.nav == 'service' %}aria-current="page"{% endif %} href="{{ "/service/" | relative_url }}"><span>Service</span></a>
-      </nav>
+    <nav class="top-nav" aria-label="Section navigation">
+      <a class="{% if page.nav == 'about' %}active{% endif %}" {% if page.nav == 'about' %}aria-current="page"{% endif %} href="{{ "/" | relative_url }}"><span>About</span></a>
+      <a class="{% if page.nav == 'research' %}active{% endif %}" {% if page.nav == 'research' %}aria-current="page"{% endif %} href="{{ "/research/" | relative_url }}"><span>Research</span></a>
+      <a class="{% if page.nav == 'teaching' %}active{% endif %}" {% if page.nav == 'teaching' %}aria-current="page"{% endif %} href="{{ "/teaching/" | relative_url }}"><span>Teaching</span></a>
+      <a class="{% if page.nav == 'service' %}active{% endif %}" {% if page.nav == 'service' %}aria-current="page"{% endif %} href="{{ "/service/" | relative_url }}"><span>Service</span></a>
+    </nav>
 
+    <div class="wrapper">
       <header>
         
         {% if site.avatar %}

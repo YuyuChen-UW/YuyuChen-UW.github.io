@@ -5,7 +5,7 @@
 
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=1152">
     <meta name="description" content="{{ site.description }}">
     {% if site.keywords %}
     <meta name="keywords" content="{{ site.keywords }}">
@@ -43,6 +43,10 @@
       }
 
       body {
+        min-width: 1152px;
+        padding: 0;
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
         color: #000;
         font-family: "CV Numerals", Georgia, Cambria, "Times New Roman", Times, serif;
         font-size: 16px;
@@ -55,11 +59,16 @@
       }
 
       header h1 {
-        font-size: 26px;
+        font-size: 30px;
       }
 
       header position {
-        font-size: 1rem;
+        font-size: 1.125rem;
+      }
+
+      header a,
+      header email {
+        font-size: 1.1rem;
       }
 
       header department,
@@ -116,7 +125,6 @@
       .top-nav {
         display: flex;
         align-items: stretch;
-        flex-wrap: wrap;
         margin: 0 0 28px;
         padding: 0 max(16px, calc((100% - 1280px) / 2));
         background-color: #1c527b;
@@ -153,65 +161,32 @@
         display: none;
       }
 
-      .wrapper > header,
+      div.wrapper {
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 24px;
+        width: 1120px;
+        margin: 0 auto;
+      }
+
+      .wrapper > header {
+        position: sticky;
+        top: 80px;
+        width: 240px;
+        padding: 0;
+      }
+
+      .image.avatar img {
+        width: 130px;
+        padding: 10px;
+      }
+
       .wrapper > section {
-        padding-top: 0;
-      }
-
-      .wrapper > section:first-child {
-        float: none;
-        width: min(856px, 100%);
-        margin-inline: auto;
-        border-top: 0;
-      }
-
-      @media screen and (max-width: 960px) {
-        .top-nav {
-          margin: -15px -15px 28px;
-          padding-inline: 15px;
-        }
-      }
-
-      @media screen and (max-width: 480px) {
-        .top-nav a {
-          flex: 1 1 50%;
-          justify-content: center;
-        }
-      }
-
-      @media print, screen and (min-width: 961px) {
-        .wrapper {
-          width: min(1040px, calc(100% - 112px));
-        }
-
-        header,
-        footer {
-          width: 240px;
-          transform: translateX(-40px);
-        }
-
-        .image.avatar img {
-          width: 130px;
-          padding: 10px;
-        }
-
-        header h1 {
-          font-size: 30px;
-        }
-
-        header position {
-          font-size: 1.125rem;
-        }
-
-        header a,
-        header email {
-          font-size: 1.1rem;
-        }
-
-        header + section {
-          width: calc(100% - 184px);
-          transform: translateX(40px);
-        }
+        width: 856px;
+        margin: 0;
+        padding: 0 0 50px;
+        border: 0;
       }
 
     </style>
@@ -299,11 +274,7 @@
       {% endif %}
 
       </section>
-      <footer>
-        
-      </footer>
     </div>
-    <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
     {% if site.google_analytics %}
     <script>
       (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){

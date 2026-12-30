@@ -62,11 +62,6 @@ permalink: /research/
     white-space: nowrap;
   }
 
-  @media screen and (max-width: 600px) {
-    .research-interests {
-      grid-template-columns: minmax(0, 1fr);
-    }
-  }
 </style>
 
 ## Research Interests

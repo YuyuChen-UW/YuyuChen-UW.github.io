@@ -27,11 +27,6 @@ permalink: /service/
     break-inside: avoid;
   }
 
-  @media print, screen and (max-width: 720px) {
-    .journal-columns {
-      columns: 1;
-    }
-  }
 
 </style>
 

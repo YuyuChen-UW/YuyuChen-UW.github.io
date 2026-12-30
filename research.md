@@ -33,17 +33,13 @@ permalink: /research/
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
-    column-gap: 1rem;
+    column-gap: 0.5rem;
     min-width: 0;
-  }
-
-  .paper-heading,
-  .paper-journal {
-    flex-basis: 100%;
   }
 
   .paper-heading {
     display: flex;
+    flex-basis: 100%;
     align-items: baseline;
     justify-content: space-between;
     gap: 0.5rem;

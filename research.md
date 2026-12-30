@@ -16,6 +16,42 @@ permalink: /research/
     gap: 0.25rem 2rem;
   }
 
+  .paper-entry {
+    display: grid;
+    grid-template-columns: minmax(1.75em, max-content) max-content minmax(0, 1fr);
+    align-items: start;
+    column-gap: 0.375em;
+    padding: 12px 0;
+    border-bottom: 1px solid #d3d3d3;
+  }
+
+  .paper-year {
+    white-space: nowrap;
+    color: #b22222;
+  }
+
+  .paper-details {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 1rem;
+    min-width: 0;
+  }
+
+  .paper-title,
+  .paper-journal {
+    flex-basis: 100%;
+  }
+
+  .paper-actions {
+    margin-inline-start: auto;
+    text-align: right;
+  }
+
+  .paper-actions a {
+    white-space: nowrap;
+  }
+
   @media screen and (max-width: 600px) {
     .research-interests {
       grid-template-columns: minmax(0, 1fr);
@@ -38,28 +74,177 @@ Actuarial Science and Quantitative Risk Management
 </ul>
 
 ## Manuscripts
-<ul class="paper-list" style="list-style-type: none; padding-left: 0;">
-  <li>[4] Chen, Y. and Miao, Z. (2026). Conditional mean risk sharing for independent risks with infinite mean. <a href="https://arxiv.org/abs/2612.44187">[arXiv]</a></li>
-  <li>[3] Miao, Z., Chen, Y., and Li, H. (2026). Risk sharing for background risk models with infinite mean. <a href="https://arxiv.org/abs/2611.27485">[arXiv]</a></li>
-  <li>[2] Chen, Y., Lin, L., and Wang, R. (2026). Universal Value-at-Risk superadditivity. <a href="https://arxiv.org/abs/2606.22884">[arXiv]</a></li>
-  <li>[1] Calderín-Ojeda, E., Chen, Y., and Tan, S. W. (2026). Capital allocation and tail central moments for the multivariate normal mean-variance mixture distribution. <a href="https://arxiv.org/abs/2601.00568">[arXiv]</a></li>
+<ul class="paper-list manuscript-list" role="list">
+  <li class="paper-entry">
+    <span class="paper-number">[4]</span>
+    <span class="paper-year">(2026)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="manuscript-4">Conditional mean risk sharing for independent risks with infinite mean</span>
+      <span class="paper-authors">(with Ziting Miao)</span>
+      <span class="paper-actions"><a href="https://arxiv.org/abs/2612.44187" aria-label="arXiv preprint" aria-describedby="manuscript-4" title="arXiv preprint">[arXiv]</a></span>
+    </div>
+  </li>
+  <li class="paper-entry">
+    <span class="paper-number">[3]</span>
+    <span class="paper-year">(2026)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="manuscript-3">Risk sharing for background risk models with infinite mean</span>
+      <span class="paper-authors">(with Ziting Miao and Han Li)</span>
+      <span class="paper-actions"><a href="https://arxiv.org/abs/2611.27485" aria-label="arXiv preprint" aria-describedby="manuscript-3" title="arXiv preprint">[arXiv]</a></span>
+    </div>
+  </li>
+  <li class="paper-entry">
+    <span class="paper-number">[2]</span>
+    <span class="paper-year">(2026)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="manuscript-2">Universal Value-at-Risk superadditivity</span>
+      <span class="paper-authors">(with Liyuan Lin and Ruodu Wang)</span>
+      <span class="paper-actions"><a href="https://arxiv.org/abs/2606.22884" aria-label="arXiv preprint" aria-describedby="manuscript-2" title="arXiv preprint">[arXiv]</a></span>
+    </div>
+  </li>
+  <li class="paper-entry">
+    <span class="paper-number">[1]</span>
+    <span class="paper-year">(2026)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="manuscript-1">Capital allocation and tail central moments for the multivariate normal mean-variance mixture distribution</span>
+      <span class="paper-authors">(with Enrique Calderín-Ojeda and Soon Wei Tan)</span>
+      <span class="paper-actions"><a href="https://arxiv.org/abs/2601.00568" aria-label="arXiv preprint" aria-describedby="manuscript-1" title="arXiv preprint">[arXiv]</a></span>
+    </div>
+  </li>
 </ul>
 
 ## Publications
-<ul class="paper-list" style="list-style-type: none; padding-left: 0;">
-  <li>[13] Chen, Y., Hu, T., Shneer, S., and Zou, Z. (2026). Stochastic dominance for linear combinations of infinite-mean risks. <em>Journal of Applied Probability</em>. <a href="https://doi.org/10.1017/jpr.2026.10138">[doi]</a> <a href="https://arxiv.org/abs/2505.01739">[arXiv]</a></li>
-  <li>[12] Miao, Z., Li, H., and Chen, Y. (2026). Gradient boosted multi-population mortality modelling with high-frequency data. <em>ASTIN Bulletin</em>. <a href="https://doi.org/10.1017/asb.2026.10104">[doi]</a> <a href="https://arxiv.org/pdf/2507.09983">[arXiv]</a></li>
-  <li>[11] Chen, Y., Wang, R., Wang, Y., and Zhu, W. (2026). Sub-uniformity of harmonic mean p-values. <em>Canadian Journal of Statistics</em>. <a href="https://doi.org/10.1002/cjs.70017">[doi]</a> <a href="https://arxiv.org/abs/2405.01368">[arXiv]</a></li>
-  <li>[10] Chen, Y. and Shneer, S. (2026). Risk aggregation and stochastic dominance for a class of heavy-tailed distributions. <em>ASTIN Bulletin</em>. <a href="https://doi.org/10.1017/asb.2025.10053">[doi]</a> <a href="https://arxiv.org/abs/2408.15033">[arXiv]</a></li>
-  <li>[9] Chen, Y., Embrechts, P., and Wang, R. (2025). Risk exchange under infinite-mean Pareto models. <em>Insurance: Mathematics and Economics</em>. <a href="https://doi.org/10.1016/j.insmatheco.2025.103131">[doi]</a> <a href="https://arxiv.org/abs/2403.20171">[arXiv]</a></li>
-  <li>[8] Boonen, T. J., Chen, Y., Han, X., and Wang, Q. (2025). Optimal insurance design with Lambda-Value-at-Risk. <em>European Journal of Operational Research</em>. <a href="https://doi.org/10.1016/j.ejor.2025.04.038">[doi]</a> <a href="https://arxiv.org/abs/2408.09799">[arXiv]</a></li>
-  <li>[7] Chen, Y., Embrechts, P., and Wang, R. (2025). An unexpected stochastic dominance: Pareto distributions, dependence, and diversification. <em>Operations Research</em>. <a href="https://doi.org/10.1287/opre.2022.0505">[doi]</a> <a href="https://arxiv.org/abs/2208.08471">[arXiv]</a></li>
-  <li>[6] Chen, Y., Hu, T., Wang, R., and Zou, Z. (2025). Diversification for infinite-mean Pareto models without risk aversion. <em>European Journal of Operational Research</em>. <a href="https://doi.org/10.1016/j.ejor.2025.01.039">[doi]</a> <a href="https://arxiv.org/abs/2404.18467">[arXiv]</a></li>
-  <li>[5] Chen, Y. and Wang, R. (2025). Infinite-mean models in risk management: Discussions and recent advances. <em>Risk Sciences</em>. <a href="https://doi.org/10.1016/j.risk.2024.100003">[doi]</a> <a href="https://arxiv.org/abs/2408.08678">[arXiv]</a></li>
-  <li>[4] Chen, Y., Liu, P., Tan, K. S., and Wang, R. (2023). Trade-off between validity and efficiency of merging p-values under arbitrary dependence. <em>Statistica Sinica</em>. <a href="https://doi.org/10.5705/ss.202021.0071">[doi]</a> <a href="https://arxiv.org/abs/2007.12366">[arXiv]</a> <a href="https://github.com/YuyuChen-UW/pmerge">[R package]</a></li>
-  <li>[3] Chen, Y., Liu, P., Liu, Y., and Wang, R. (2022). Ordering and inequalities for mixtures on risk aggregation. <em>Mathematical Finance</em>. <a href="https://doi.org/10.1111/mafi.12323">[doi]</a> <a href="https://arxiv.org/abs/2007.12338">[arXiv]</a></li>
-  <li>[2] Chen, Y., Lin, L., and Wang, R. (2022). Risk aggregation under dependence uncertainty and an order constraint. <em>Insurance: Mathematics and Economics</em>. <a href="https://doi.org/10.1016/j.insmatheco.2021.10.006">[doi]</a> <a href="https://arxiv.org/abs/2104.07718">[arXiv]</a></li>
-  <li>[1] Badescu, A., Chen, Y., Couch, M., and Cui, Z. (2019). Variance swaps valuation under non-affine GARCH models and their diffusion limits. <em>Quantitative Finance</em>. <a href="https://doi.org/10.1080/14697688.2018.1478120">[doi]</a> <a href="https://www.researchgate.net/publication/326759271_Variance_swaps_valuation_under_non-affine_GARCH_models_and_their_diffusion_limits/link/5b7c82a8a6fdcc5f8b5afd79/download">[PDF]</a></li>
+<ul class="paper-list publication-list" role="list">
+  <li class="paper-entry">
+    <span class="paper-number">[13]</span>
+    <span class="paper-year">(2026)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="publication-13">Stochastic dominance for linear combinations of infinite-mean risks</span>
+      <em class="paper-journal">Journal of Applied Probability</em>
+      <span class="paper-authors">(with Taizhong Hu, Seva Shneer and Zhenfeng Zou)</span>
+      <span class="paper-actions"><a href="https://doi.org/10.1017/jpr.2026.10138" aria-label="Journal article (DOI)" aria-describedby="publication-13" title="Journal article (DOI)">[doi]</a> <a href="https://arxiv.org/abs/2505.01739" aria-label="arXiv preprint" aria-describedby="publication-13" title="arXiv preprint">[arXiv]</a></span>
+    </div>
+  </li>
+  <li class="paper-entry">
+    <span class="paper-number">[12]</span>
+    <span class="paper-year">(2026)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="publication-12">Gradient boosted multi-population mortality modelling with high-frequency data</span>
+      <em class="paper-journal">ASTIN Bulletin</em>
+      <span class="paper-authors">(with Ziting Miao and Han Li)</span>
+      <span class="paper-actions"><a href="https://doi.org/10.1017/asb.2026.10104" aria-label="Journal article (DOI)" aria-describedby="publication-12" title="Journal article (DOI)">[doi]</a> <a href="https://arxiv.org/pdf/2507.09983" aria-label="arXiv preprint" aria-describedby="publication-12" title="arXiv preprint">[arXiv]</a></span>
+    </div>
+  </li>
+  <li class="paper-entry">
+    <span class="paper-number">[11]</span>
+    <span class="paper-year">(2026)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="publication-11">Sub-uniformity of harmonic mean p-values</span>
+      <em class="paper-journal">Canadian Journal of Statistics</em>
+      <span class="paper-authors">(with Ruodu Wang, Yuming Wang and Wenhao Zhu)</span>
+      <span class="paper-actions"><a href="https://doi.org/10.1002/cjs.70017" aria-label="Journal article (DOI)" aria-describedby="publication-11" title="Journal article (DOI)">[doi]</a> <a href="https://arxiv.org/abs/2405.01368" aria-label="arXiv preprint" aria-describedby="publication-11" title="arXiv preprint">[arXiv]</a></span>
+    </div>
+  </li>
+  <li class="paper-entry">
+    <span class="paper-number">[10]</span>
+    <span class="paper-year">(2026)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="publication-10">Risk aggregation and stochastic dominance for a class of heavy-tailed distributions</span>
+      <em class="paper-journal">ASTIN Bulletin</em>
+      <span class="paper-authors">(with Seva Shneer)</span>
+      <span class="paper-actions"><a href="https://doi.org/10.1017/asb.2025.10053" aria-label="Journal article (DOI)" aria-describedby="publication-10" title="Journal article (DOI)">[doi]</a> <a href="https://arxiv.org/abs/2408.15033" aria-label="arXiv preprint" aria-describedby="publication-10" title="arXiv preprint">[arXiv]</a></span>
+    </div>
+  </li>
+  <li class="paper-entry">
+    <span class="paper-number">[9]</span>
+    <span class="paper-year">(2025)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="publication-9">Risk exchange under infinite-mean Pareto models</span>
+      <em class="paper-journal">Insurance: Mathematics and Economics</em>
+      <span class="paper-authors">(with Paul Embrechts and Ruodu Wang)</span>
+      <span class="paper-actions"><a href="https://doi.org/10.1016/j.insmatheco.2025.103131" aria-label="Journal article (DOI)" aria-describedby="publication-9" title="Journal article (DOI)">[doi]</a> <a href="https://arxiv.org/abs/2403.20171" aria-label="arXiv preprint" aria-describedby="publication-9" title="arXiv preprint">[arXiv]</a></span>
+    </div>
+  </li>
+  <li class="paper-entry">
+    <span class="paper-number">[8]</span>
+    <span class="paper-year">(2025)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="publication-8">Optimal insurance design with Lambda-Value-at-Risk</span>
+      <em class="paper-journal">European Journal of Operational Research</em>
+      <span class="paper-authors">(with Tim J. Boonen, Xia Han and Qiuqi Wang)</span>
+      <span class="paper-actions"><a href="https://doi.org/10.1016/j.ejor.2025.04.038" aria-label="Journal article (DOI)" aria-describedby="publication-8" title="Journal article (DOI)">[doi]</a> <a href="https://arxiv.org/abs/2408.09799" aria-label="arXiv preprint" aria-describedby="publication-8" title="arXiv preprint">[arXiv]</a></span>
+    </div>
+  </li>
+  <li class="paper-entry">
+    <span class="paper-number">[7]</span>
+    <span class="paper-year">(2025)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="publication-7">An unexpected stochastic dominance: Pareto distributions, dependence, and diversification</span>
+      <em class="paper-journal">Operations Research</em>
+      <span class="paper-authors">(with Paul Embrechts and Ruodu Wang)</span>
+      <span class="paper-actions"><a href="https://doi.org/10.1287/opre.2022.0505" aria-label="Journal article (DOI)" aria-describedby="publication-7" title="Journal article (DOI)">[doi]</a> <a href="https://arxiv.org/abs/2208.08471" aria-label="arXiv preprint" aria-describedby="publication-7" title="arXiv preprint">[arXiv]</a></span>
+    </div>
+  </li>
+  <li class="paper-entry">
+    <span class="paper-number">[6]</span>
+    <span class="paper-year">(2025)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="publication-6">Diversification for infinite-mean Pareto models without risk aversion</span>
+      <em class="paper-journal">European Journal of Operational Research</em>
+      <span class="paper-authors">(with Taizhong Hu, Ruodu Wang and Zhenfeng Zou)</span>
+      <span class="paper-actions"><a href="https://doi.org/10.1016/j.ejor.2025.01.039" aria-label="Journal article (DOI)" aria-describedby="publication-6" title="Journal article (DOI)">[doi]</a> <a href="https://arxiv.org/abs/2404.18467" aria-label="arXiv preprint" aria-describedby="publication-6" title="arXiv preprint">[arXiv]</a></span>
+    </div>
+  </li>
+  <li class="paper-entry">
+    <span class="paper-number">[5]</span>
+    <span class="paper-year">(2025)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="publication-5">Infinite-mean models in risk management: Discussions and recent advances</span>
+      <em class="paper-journal">Risk Sciences</em>
+      <span class="paper-authors">(with Ruodu Wang)</span>
+      <span class="paper-actions"><a href="https://doi.org/10.1016/j.risk.2024.100003" aria-label="Journal article (DOI)" aria-describedby="publication-5" title="Journal article (DOI)">[doi]</a> <a href="https://arxiv.org/abs/2408.08678" aria-label="arXiv preprint" aria-describedby="publication-5" title="arXiv preprint">[arXiv]</a></span>
+    </div>
+  </li>
+  <li class="paper-entry">
+    <span class="paper-number">[4]</span>
+    <span class="paper-year">(2023)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="publication-4">Trade-off between validity and efficiency of merging p-values under arbitrary dependence</span>
+      <em class="paper-journal">Statistica Sinica</em>
+      <span class="paper-authors">(with Peng Liu, Ken Seng Tan and Ruodu Wang)</span>
+      <span class="paper-actions"><a href="https://doi.org/10.5705/ss.202021.0071" aria-label="Journal article (DOI)" aria-describedby="publication-4" title="Journal article (DOI)">[doi]</a> <a href="https://arxiv.org/abs/2007.12366" aria-label="arXiv preprint" aria-describedby="publication-4" title="arXiv preprint">[arXiv]</a> <a href="https://github.com/YuyuChen-UW/pmerge" aria-label="R package" aria-describedby="publication-4" title="R package">[R package]</a></span>
+    </div>
+  </li>
+  <li class="paper-entry">
+    <span class="paper-number">[3]</span>
+    <span class="paper-year">(2022)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="publication-3">Ordering and inequalities for mixtures on risk aggregation</span>
+      <em class="paper-journal">Mathematical Finance</em>
+      <span class="paper-authors">(with Peng Liu, Yang Liu and Ruodu Wang)</span>
+      <span class="paper-actions"><a href="https://doi.org/10.1111/mafi.12323" aria-label="Journal article (DOI)" aria-describedby="publication-3" title="Journal article (DOI)">[doi]</a> <a href="https://arxiv.org/abs/2007.12338" aria-label="arXiv preprint" aria-describedby="publication-3" title="arXiv preprint">[arXiv]</a></span>
+    </div>
+  </li>
+  <li class="paper-entry">
+    <span class="paper-number">[2]</span>
+    <span class="paper-year">(2022)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="publication-2">Risk aggregation under dependence uncertainty and an order constraint</span>
+      <em class="paper-journal">Insurance: Mathematics and Economics</em>
+      <span class="paper-authors">(with Liyuan Lin and Ruodu Wang)</span>
+      <span class="paper-actions"><a href="https://doi.org/10.1016/j.insmatheco.2021.10.006" aria-label="Journal article (DOI)" aria-describedby="publication-2" title="Journal article (DOI)">[doi]</a> <a href="https://arxiv.org/abs/2104.07718" aria-label="arXiv preprint" aria-describedby="publication-2" title="arXiv preprint">[arXiv]</a></span>
+    </div>
+  </li>
+  <li class="paper-entry">
+    <span class="paper-number">[1]</span>
+    <span class="paper-year">(2019)</span>
+    <div class="paper-details">
+      <span class="paper-title" id="publication-1">Variance swaps valuation under non-affine GARCH models and their diffusion limits</span>
+      <em class="paper-journal">Quantitative Finance</em>
+      <span class="paper-authors">(with Alexandru Badescu, Matthew Couch and Zhenyu Cui)</span>
+      <span class="paper-actions"><a href="https://doi.org/10.1080/14697688.2018.1478120" aria-label="Journal article (DOI)" aria-describedby="publication-1" title="Journal article (DOI)">[doi]</a> <a href="https://www.researchgate.net/publication/326759271_Variance_swaps_valuation_under_non-affine_GARCH_models_and_their_diffusion_limits/link/5b7c82a8a6fdcc5f8b5afd79/download" aria-label="Paper PDF" aria-describedby="publication-1" title="Paper PDF">[PDF]</a></span>
+    </div>
+  </li>
 </ul>
 
 ## Conferences

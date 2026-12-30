@@ -25,7 +25,6 @@ permalink: /service/
 
   .journal-columns li {
     break-inside: avoid;
-    margin-bottom: 0.2rem;
   }
 
   @media print, screen and (max-width: 720px) {

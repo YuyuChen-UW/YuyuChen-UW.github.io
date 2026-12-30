@@ -82,6 +82,16 @@
 
       section ul {
         padding-left: 1.25rem;
+        line-height: 1.375;
+      }
+
+      section[data-page="about"],
+      section[data-page="teaching"] {
+        --entry-gap: 8px;
+      }
+
+      section ul:not(.research-interests) > li + li:not(.paper-entry) {
+        margin-top: var(--entry-gap, 4px);
       }
 
       ul.paper-list {
@@ -148,6 +158,13 @@
         padding-top: 0;
       }
 
+      .wrapper > section:first-child {
+        float: none;
+        width: min(856px, 100%);
+        margin-inline: auto;
+        border-top: 0;
+      }
+
       @media screen and (max-width: 960px) {
         .top-nav {
           margin: -15px -15px 28px;
@@ -191,7 +208,7 @@
           font-size: 1.1rem;
         }
 
-        section {
+        header + section {
           width: calc(100% - 184px);
           transform: translateX(40px);
         }
@@ -209,6 +226,7 @@
     </nav>
 
     <div class="wrapper">
+      {% if page.nav == 'about' %}
       <header>
         
         {% if site.avatar %}
@@ -269,7 +287,8 @@
         <br>
 
       </header>
-      <section>
+      {% endif %}
+      <section data-page="{{ page.nav }}">
 
       {{ content }}
 
